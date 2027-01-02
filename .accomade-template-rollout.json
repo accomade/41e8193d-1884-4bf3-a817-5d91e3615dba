@@ -1,7 +1,7 @@
 {
   "templateCommit": "6c8c5ebde0fd8c3f2084bc880048d645f799ee8d",
   "templatePushedAt": "2027-01-01T21:54:53Z",
-  "status": "pending",
-  "deployId": null,
-  "updatedAt": "2027-01-02T02:10:11.156Z"
+  "status": "triggered",
+  "deployId": "dep-dcs5p24s728c73ek9e7g",
+  "updatedAt": "2027-01-02T02:10:16.564Z"
 }
